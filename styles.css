@@ -1,0 +1,22 @@
+body {
+    background-color: bisque;
+}
+h1{
+    font-family: 'Times New Roman', Times, serif;
+    color:blueviolet;
+}
+
+p {
+    font-family: 'Times New Roman', Times, serif;
+    color:blueviolet;
+
+}
+img {
+    width: 400px;   /* Set the desired width */
+    height: auto;   /* Maintain aspect ratio */
+}img {
+    display: block;
+    margin: 0 auto;
+    width: 400px;
+    height: auto;
+}
